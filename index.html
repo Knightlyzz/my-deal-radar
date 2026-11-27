@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY Deal Radar — Daily Shopee Malaysia Price Watch</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #ee4d2d;
+      --accent-dark: #d73211;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.25rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #fff1ee;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    header h1 { font-size: 1.9rem; margin-bottom: 0.4rem; }
+    header p { color: var(--muted); max-width: 560px; margin: 0 auto; font-size: 0.95rem; }
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1.25rem; }
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .section-title span { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06); }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    .card h2 { font-size: 1.02rem; margin-bottom: 0.45rem; }
+    .desc { font-size: 0.87rem; color: var(--muted); margin-bottom: 1rem; }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 0.9rem;
+    }
+    .price { font-size: 1.15rem; font-weight: 800; color: var(--accent); }
+    .note { font-size: 0.78rem; color: #16a34a; font-weight: 600; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.65rem 1rem;
+      border-radius: 8px;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      padding: 2.5rem 1.25rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Malaysia Price Tracker</div>
+    <h1>MY Deal Radar</h1>
+    <p>Curated hardware, everyday tech, DIY tools, and automotive accessories tracked across Shopee Malaysia for value-first buyers.</p>
+  </header>
+
+  <main>
+    <div class="section-title">
+      Featured Value Picks
+      <span>Updated: Nov 2026</span>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <div class="tag">Tech &amp; Power</div>
+          <h2>UGREEN Nexode 65W GaN 3-Port Charger</h2>
+          <p class="desc">Compact PD 3.0 travel charger capable of powering laptops, phones, and single-board setups simultaneously.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 89 – RM 115</span>
+            <span class="note">Price Watch</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=ugreen+65w+gan+charger" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">DIY &amp; Tools</div>
+          <h2>Bosch Go 3 Cordless Electric Screwdriver</h2>
+          <p class="desc">Compact USB-C rechargeable precision driver with mechanical clutch for electronics and home assembly.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 165 – RM 195</span>
+            <span class="note">Best Value</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=bosch+go+3+screwdriver" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">Auto &amp; Garage</div>
+          <h2>70mai Dash Cam A510 Dual Channel</h2>
+          <p class="desc">Sony STARVIS 2 sensor front and rear dashcam with reliable night plate clarity for Malaysian roads.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 369 – RM 429</span>
+            <span class="note">Hot Pick</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=70mai+a510+dashcam" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">Storage &amp; PC</div>
+          <h2>SanDisk Extreme 256GB microSDXC A2 V30</h2>
+          <p class="desc">High-endurance read/write speeds suitable for dashcams, action cams, and compact edge devices.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 95 – RM 120</span>
+            <span class="note">Mall Deals</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=sandisk+extreme+256gb+microsd" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">Auto &amp; Maintenance</div>
+          <h2>Baseus Super Energy Car Jump Starter</h2>
+          <p class="desc">Pocket-sized emergency battery booster and USB power bank built for quick roadside rescues.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 155 – RM 189</span>
+            <span class="note">Tracked Daily</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=baseus+car+jump+starter" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="tag">Smart Home</div>
+          <h2>Tapo P110 Smart Wi-Fi Plug (Energy Monitor)</h2>
+          <p class="desc">Track real-time wattage draw and automate schedules for desk rigs, fans, and appliances.</p>
+        </div>
+        <div>
+          <div class="price-row">
+            <span class="price">~RM 35 – RM 45</span>
+            <span class="note">Budget Pick</span>
+          </div>
+          <a class="btn" href="https://shopee.com.my/search?keyword=tapo+p110+smart+plug" target="_blank" rel="noopener">Check on Shopee MY →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>MY Deal Radar</strong> — Independent Malaysian deal curation &amp; price tracking. Prices fluctuate based on seller vouchers and campaigns.</p>
+  </footer>
+</body>
+</html>
